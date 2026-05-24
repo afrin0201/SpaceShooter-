@@ -127,7 +127,6 @@ void boss_fire(int x)
 			fireballx[i] = 900;
 			firebally[i] = by + 50;
 			fireballactive[i] = 1;
-			// PlaySoundA("shoot.wav", NULL, SND_ASYNC | SND_FILENAME);
 			break;
 		}
 	}
